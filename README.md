@@ -27,8 +27,8 @@
 ### Option B — Local Setup
 ```bash
 # 1. Clone the repo
-git clone https://github.com/YOUR_USERNAME/trader-sentiment-analysis.git
-cd trader-sentiment-analysis
+git clone https://github.com/Aditya33534523/DS-Primetrade.ai.git
+cd DS-Primetrade.ai
 
 # 2. Install dependencies
 pip install pandas numpy matplotlib seaborn scikit-learn ydata-profiling streamlit
